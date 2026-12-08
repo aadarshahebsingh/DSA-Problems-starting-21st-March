@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0055-jump-game) |
+| [0078-subsets](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0078-subsets) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0152-maximum-product-subarray) |
@@ -510,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0078-subsets) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1940-maximum-xor-for-each-query](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/1940-maximum-xor-for-each-query) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/2059-unique-length-3-palindromic-subsequences) |
@@ -786,6 +788,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0040-combination-sum-ii) |
+| [0078-subsets](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/0494-target-sum) |
 | [1160-letter-tile-possibilities](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/1160-letter-tile-possibilities) |
 | [1715-split-a-string-into-the-max-number-of-unique-substrings](https://github.com/aadarshahebsingh/DSA-Problems-starting-21st-March/tree/master/1715-split-a-string-into-the-max-number-of-unique-substrings) |
